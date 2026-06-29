@@ -8,6 +8,5 @@ import com.hospital.modal.Doctor;
 
 public interface DoctoryRepository  extends JpaRepository<Doctor, Long>{
 	
-//	 List<Doctor> findByName(String name);
 
 }
