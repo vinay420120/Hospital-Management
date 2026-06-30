@@ -10,11 +10,12 @@ import org.springframework.web.bind.annotation.RestController;
 import com.hospital.modal.Doctor;
 import com.hospital.service.DoctorService;
 
+import jakarta.validation.Valid;
+
 @RestController
 @RequestMapping("/doctors")
 public class DoctorController {
 	
-//	@Autowired
 	private DoctorService service;
 	
 	public DoctorController(DoctorService service) {
@@ -22,7 +23,7 @@ public class DoctorController {
 	}
 	
 	@PostMapping
-	public Doctor addDoctor(@RequestBody Doctor doctor) {
+	public Doctor addDoctor(@Valid @RequestBody Doctor doctor) {
 		
 		return service.saveDoctor(doctor);
 	}
