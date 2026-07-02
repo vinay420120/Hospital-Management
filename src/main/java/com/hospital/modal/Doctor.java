@@ -21,6 +21,11 @@ public class Doctor {
 	@NotBlank(message = "Doctor name is required")
 	private String doctorName;
 	
+	@NotBlank(message = "specialization is required")
+	private String specialization;
+	
+	private String phone;
+	
 	public Long getDoctorId() {
 		return doctorId;
 	}
@@ -52,10 +57,7 @@ public class Doctor {
 	public void setPhone(String phone) {
 		this.phone = phone;
 	}
-
-	private String specialization;
 	
-	private String phone;
 
 	
 }

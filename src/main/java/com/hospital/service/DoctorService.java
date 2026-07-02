@@ -1,7 +1,5 @@
 package com.hospital.service;
 
-import java.util.Optional;
-
 import org.springframework.stereotype.Service;
 
 import com.hospital.exception.DoctorNotFoundException;
